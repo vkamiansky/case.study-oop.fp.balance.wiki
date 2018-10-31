@@ -28,6 +28,16 @@
 
 Книги Ицика Бен-Гана про SQL. См. [Список на Amazon](https://www.amazon.com/Itzik-Ben-Gan/e/B001IGQENW)
 
+Чистые функции и ФП. См. [Навин Кумар "Введение в функциональное программирование на C#"(анг.)](https://medium.com/@naveenrtr/introduction-to-functional-programming-with-c-b167f15221e1)
+
+Принцип разделения интерфейсов (I). См. [Объяснение ISP на codeburst.io(анг.)](https://codeburst.io/understanding-solid-principles-interface-segregation-principle-b2d57026cf6c)
+
+Принцип единственной ответственности (S). См. [Объяснение ISP на codeburst.io(анг.)](https://codeburst.io/understanding-solid-principles-single-responsibility-b7c7ec0bf80)
+
+Принцип инверсии зависимостей (D). См. [Объяснение ISP на codeburst.io(анг.)](https://codeburst.io/understanding-solid-principles-dependency-injection-d570c15560ab)
+
+Внедрение зависимостей. См. [2018г. Лекция Марка Зееманна "Ещё раз о внедрении зависимостей"(анг.)](https://www.youtube.com/watch?v=4hvIwRHylj0), [2011г. Марка Зееманн "Внедрение зависимостей в .NET"(анг.)](https://www.manning.com/books/dependency-injection-in-dot-net)
+
 Продвинутые возможности Autofac по внедрению зависимостей. См. [Документация Autofac "Поддержка неявных типов отношений"(анг.)](http://docs.autofac.org/en/latest/resolve/relationships.html)
 
 Исследование Stack Overflow 2018. См. [Страница исследования(анг.)](https://insights.stackoverflow.com/survey/2018)
